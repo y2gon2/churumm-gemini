@@ -1,0 +1,6 @@
+# Caddyfile
+https://192.168.0.123:8443 {
+  tls internal
+  reverse_proxy /ws* 127.0.0.1:8080
+  reverse_proxy 127.0.0.1:5173
+}
